@@ -7,7 +7,7 @@ describe("ESC Hacker Escape Room - VG Challenges page tests", () => {
     cy.visit("/features.html")
   });
 
-  // --- Test 1: Filter-element finns och kan interageras med ---
+  // Test 1: Filter-element finns och kan interageras med 
   it("Visar filter-element och knappar", () => {
     // Filter-knappen ska finnas
     cy.get(".filterBtn").should("exist").click()
@@ -25,7 +25,7 @@ describe("ESC Hacker Escape Room - VG Challenges page tests", () => {
     cy.get("#resetRating").should("exist")
   });
 
-  // --- Test 2: Navigering mellan startsidan och challenges ---
+  // Test 2: Navigering mellan startsidan och challenges
   it("Navigerar från startsidan till challenges-sidan", () => {
     cy.visit("/")
     cy.contains("Online challenges").click()
@@ -37,7 +37,7 @@ describe("ESC Hacker Escape Room - VG Challenges page tests", () => {
     cy.contains("Our Challenges").should("exist")
   });
 
-  // --- Test 3: Sökning med keyword som kan ge rätt/fel ---
+  //  Test 3: Sökning med keyword som kan ge rätt/fel 
   it("Sökning på keyword fungerar", () => {
     // Öppna filterpanelen först
     cy.get(".filterBtn").click()
@@ -55,7 +55,7 @@ describe("ESC Hacker Escape Room - VG Challenges page tests", () => {
     cy.get("#info").should("contain.text", "No match found")
   });
 
-  // --- Test 4: Klicka på taggar filtrerar korrekt ---
+  //Test 4: Klicka på taggar filtrerar korrekt
   it("Tag-filter fungerar", () => {
     cy.get(".filterBtn").click()
 
@@ -67,7 +67,7 @@ describe("ESC Hacker Escape Room - VG Challenges page tests", () => {
     cy.get("#info").should("exist")
   });
 
-  // --- Test 5: Checkbox Online/On-site filter ---
+  //  Test 5: Checkbox Online/On-site filter 
   it("Online / On-site filter fungerar", () => {
     cy.get(".filterBtn").click()
 
