@@ -326,18 +326,18 @@ function applyAllFilters() {
 
   displayCards(filtered);
 
+  
   // GLOBAL "No match found" – använd samma som i keyword-sök
-  if (filtered.length === 0) {
-    if (infomessage && infoText) {
-      infomessage.style.display = "block";
-      infoText.textContent = "No match found";
-    }
-
-    if (noMatchMessage) noMatchMessage.style.display = "block";
-  } else {
-    if (infomessage) infomessage.style.display = "none";
-    if (noMatchMessage) noMatchMessage.style.display = "none";
+if (filtered.length === 0) {
+  if (infomessage && infoText) {
+    infomessage.style.display = "block";
+    infoText.textContent = "No match found";
   }
+} else {
+  if (infomessage) {
+    infomessage.style.display = "none";
+  }
+}
 }
 
 export function updateRatingFilter(min, max) {
